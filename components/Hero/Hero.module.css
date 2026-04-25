@@ -1,0 +1,306 @@
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 10rem 2.5rem 5rem 12vw;
+  max-width: 1440px;
+  margin: 0 auto;
+  position: relative;
+  gap: 1rem;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--bg);
+  background: var(--text);
+  padding: 0.38rem 0.9rem;
+  border-radius: 100px;
+  margin-bottom: 2rem;
+}
+
+.eyebrowDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 7.5vw, 7rem);
+  font-weight: 300;
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+  color: var(--text);
+  max-width: 680px;
+}
+
+.name em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.line {
+  width: 40px;
+  height: 1px;
+  background: var(--faint);
+  margin: 2rem 0;
+}
+
+.tagline {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 330px;
+}
+
+.ctaRow {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 2.2rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.78rem 1.8rem;
+  border-radius: 100px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: none;
+  transition: all 0.25s;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.btnFill {
+  background: var(--accent);
+  color: var(--bg);
+  border: 1px solid var(--accent);
+}
+
+.btnFill:hover {
+  opacity: 0.82;
+}
+
+.btnOutline {
+  border: 1px solid var(--border);
+  color: var(--muted);
+  background: transparent;
+}
+
+.btnOutline:hover {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.tags {
+  display: flex;
+  gap: 1.8rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.63rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.tagDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* Hero visual placeholder */
+.visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-top: -3rem;
+}
+
+.placeholder {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-width: 420px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholderLabel {
+  position: absolute;
+  bottom: -1.6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--faint);
+  white-space: nowrap;
+}
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.ring1 {
+  width: 100%;
+  height: 100%;
+  border: 1px dashed var(--border);
+}
+
+.ring2 {
+  width: 72%;
+  height: 72%;
+  border: 1px solid var(--border-light);
+}
+
+.crosshair {
+  position: absolute;
+  background: var(--border);
+}
+
+.crosshairH {
+  width: 100%;
+  height: 1px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.crosshairV {
+  height: 100%;
+  width: 1px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.center {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.5;
+  position: relative;
+  z-index: 2;
+}
+
+.tick {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+}
+
+.tick::before,
+.tick::after {
+  content: '';
+  position: absolute;
+  background: var(--faint);
+}
+
+.tickTl {
+  top: 0;
+  left: 0;
+}
+.tickTl::before {
+  width: 1px;
+  height: 12px;
+  top: 0;
+  left: 0;
+}
+.tickTl::after {
+  width: 12px;
+  height: 1px;
+  top: 0;
+  left: 0;
+}
+
+.tickTr {
+  top: 0;
+  right: 0;
+}
+.tickTr::before {
+  width: 1px;
+  height: 12px;
+  top: 0;
+  right: 0;
+}
+.tickTr::after {
+  width: 12px;
+  height: 1px;
+  top: 0;
+  right: 0;
+}
+
+.tickBl {
+  bottom: 0;
+  left: 0;
+}
+.tickBl::before {
+  width: 1px;
+  height: 12px;
+  bottom: 0;
+  left: 0;
+}
+.tickBl::after {
+  width: 12px;
+  height: 1px;
+  bottom: 0;
+  left: 0;
+}
+
+.tickBr {
+  bottom: 0;
+  right: 0;
+}
+.tickBr::before {
+  width: 1px;
+  height: 12px;
+  bottom: 0;
+  right: 0;
+}
+.tickBr::after {
+  width: 12px;
+  height: 1px;
+  bottom: 0;
+  right: 0;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 8rem 1.5rem 4rem;
+  }
+
+  .visual {
+    display: none;
+  }
+}

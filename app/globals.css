@@ -1,0 +1,51 @@
+:root {
+  --bg: #faf8f5;
+  --bg2: #f3efe9;
+  --surface: #edeae4;
+  --border: rgba(28, 22, 14, 0.1);
+  --border-light: rgba(28, 22, 14, 0.06);
+  --text: #1c1814;
+  --muted: #8a8074;
+  --faint: #b8b0a4;
+  --accent: oklch(0.58 0.07 18);
+  --font-display: 'Cormorant Garant', serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.9s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.22s; }
+.delay-3 { animation-delay: 0.34s; }
